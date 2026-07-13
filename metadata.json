@@ -1,0 +1,6 @@
+{
+  "name": "BookVerse",
+  "description": "An online bookstore website allowing users to browse, search, review, and purchase books, featuring user profiles, shopping cart, checkout, order tracking, and an admin sales dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
